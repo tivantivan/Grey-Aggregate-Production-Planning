@@ -1,6 +1,6 @@
 # Grey Aggregate Production Planning
 
-This repository contains the Python code accompanying a research paper currently under peer review. The application compares two aggregate production planning strategies when demand, worker productivity, and costs are represented by interval grey numbers.
+This repository contains the Python code accompanying a research paper currently under peer review. The application compares two aggregate production planning strategies when demand, worker productivity, and costs are represented by  grey numbers.
 
 The **Chase strategy** adjusts the workforce each period to meet demand. The **Level strategy** keeps the workforce constant throughout the planning horizon and accounts for overtime, inventory, and backorders. Both strategies produce step-by-step reports showing the workforce alternatives considered, the selection process, and the resulting cost intervals.
 
